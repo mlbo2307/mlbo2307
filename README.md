@@ -44,3 +44,10 @@ Mi enfoque va más allá del software tradicional: disfruto de la investigación
 * 🎓 Finalizando mis estudios de Ingeniería de Sistemas en la UDO.
 * 🧠 Explorando arquitecturas de software, Inteligencia Artificial y metodologías ágiles.
 * 💡 Haciendo crecer mi proyecto emprendedor y equilibrando la tecnología con los negocios.
+  
+* ### 📫 Conecta conmigo
+
+> * **LinkedIn:** (https://www.linkedin.com/in/mayret-l-benitez-o-534969380/)
+> * **Email:** (mlbo230705@gmail.com)
+
+---
