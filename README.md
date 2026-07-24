@@ -1,4 +1,4 @@
-# ¡Hola, soy May! 👋 💻
+# ¡Holi, soy May! 👋 💻
 
 **Ingeniero de Sistemas en formación | Apasionado por el Desarrollo, la Automatización y los Datos**
 
@@ -10,12 +10,11 @@ Mi enfoque va más allá del software tradicional: disfruto de la investigación
 
 **Lenguajes de Programación:**
 
-### Fronted:  
-
-* **JavaScrip**
+### Frontend:  
+* **JavaScript**
 * **HTML**
-* **Css**
-### Backentd:
+* **CSS**
+### Backend:
 * **Java**
 * **Python**
 * **C++**
